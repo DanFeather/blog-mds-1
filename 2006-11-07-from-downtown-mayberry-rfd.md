@@ -1,0 +1,14 @@
+---
+title: "From Downtown Mayberry RFD"
+date: "2006-11-07 06:10:00"
+author: "fred"
+categories:
+  - "Uncategorized"
+tags:
+status: "publish"
+slug: "from-downtown-mayberry-rfd"
+post_id: "8"
+guid: "http://www.dougthompson.com/fragments/?p=8"
+---
+
+!(http://64.106.159.99/images01/pilotmt.jpg)Yesterday, I took a pleasant solo drive from Goose Creek over to the Blue Ridge Parkway. Now that the leaf-peepers have no leaves to peep, I had the long, high road to myself for 35 miles, all the way to Fancy Gap. And for the first time in thirty years, I wound down the mountain the old way--on Route 52--to the bottom of the Appalachian Escarpment, to the foot of the Blue Ridge Mountains and the piedmont of North Carolina. My destination: Mt. Airy, a town that reared and now prospers on Andy Griffith. It's almost too much as you walk along Main Street. Opie this, Aunt Bee that, and of course, Floyd's Barber Shop. Small wonder the whistled theme music wasn't piped out onto the streets at every corner. But altogether, a nice unwalmarted downtown still flourishes.Promptly at noon, (http://travelertrish.livejournal.com/) arrived at the Snappy Lunch--a local diner of some reputation, but as small as Aunt Bee's kitchen and we'd have to wait for one of the three booths. So we ended up down the street instead at the Blue Plate Diner (if I'm remembering right) and they were very accommodating. Later, we walked the sidewalks through the older homes near town and chatted, catching up on a year's worth of accumulated water under our bridges. She's been around the world. I've been around Goose Creek.But we'll do that again, Mt. Airy being about half way between us. Trish was one of the first to find Fragments, sense a resonance of fellow-feeling with a would-be writer and offer to get together to chat about writing, about goal setting, discipline and about getting your book's essence down onto the back of a business card--one of the hardest assignments I've ever been given!A writer by background and temperament, Trish left that behind to form and promote (http://www.worldstouch.org/), and just returned from many months putting feet on her intentions to make some small, remote corner of the world a better place. And she's not done yet, only home to save up enough to go back to India, Nepal, who knows where she'll travel and do this good work next.It was a great pleasure to hand her a book across the table in the diner in Mt. Airy yesterday. I never would have imagined four years ago when we met that we'd have to be careful not to get frenchfries grease on the cover of my book in the middle of Mayberry.Pictured: The distinctive silhouette of **Pilot Mountain**(aka Mt. Pilot--the bigger town not far from Mayberry) as seen from the Blue Ridge Parkway.And let me add: Slow Road Home is now available at PAGES BOOKSTORE on Main Street in downtown Mt. Airy. Now there's both a destination AND a purpose for a Saturday afternoon drive. You're welcome.

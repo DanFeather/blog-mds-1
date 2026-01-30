@@ -1,0 +1,14 @@
+---
+title: "Second Guessing Myself"
+date: "2007-01-06 12:27:00"
+author: "fred"
+categories:
+  - "Word and Images"
+tags:
+status: "publish"
+slug: "second-guessing-myself"
+post_id: "78"
+guid: "http://www.dougthompson.com/fragments/?p=78"
+---
+
+In usual fashion after I have made a major purchase (a rare and usually long-contemplated crisis in our household), it seems that a combination of curiosity and angst makes me go looking to see what kind of damage I've done. (the "you coulda had a V8 reflex, I suppose.)And, as I imagined, the reviews of the telephoto lens I've purchased are all over the map. I think the consensus among those people that are not absolute purists on the Nikon Forums is that the 18-200mm lens will do exactly what I expect it will do, provided my expectations are realistic for a consumer grade lens with an 11 factor zoom.I have, however, decided for the time being to keep the D70 body and the lenses I have, as the three lenses and two camera bodies will be interchangeable. It would be a luxury, granted, to have a backup camera (as opposed to selling it and making a little bit to replace the cash outlay about which I feel some small degree of guilt) but I have in the past done without a camera for more than a month while my mine went back to Nikon for repair, and I never want to do that again. Funny: it was the $1200-1500 I expected to make in the sales of my present equiptment that tipped me toward this purchase, and now I'm waffling on that. Oh fickle man that I am.However, says the devil on my left shoulder, remember that since you have gone to digital as-needed printing for Slow Road Home, there won't be the big outlay for a thousand books like there was last year. This year, you can move your focus (no pun intended he assures me) to photography, and this camera is a lifetime investment that may in turn bring you income! (I like the way that Rascal Rationalizer thinks!)Frankly, part of my decision was ergonomic: especially the 80-200 lens is heavy and difficult for my hands to hold, and I'm not able to very quickly (or comfortably) change lenses when the need arises suddenly. Having a single lens that will in most cases cover from wide-angle to telephoto will be a real joy, while the quality may not be 100% of what it would be with a professional lens. I am, after all, more interested in getting the shot than in a shot being perfect; it is more about making a memory money.Heck, nothing I have written is perfect by a longshot, and yet it has often been satisfying to have said it. I have similarly-realistic expectations for the photography, and perhaps both imperfect expressions taken together will come close to saying what it is that I want to say. I think that's an obtainable objective for any future marriage between images in words and pixels.

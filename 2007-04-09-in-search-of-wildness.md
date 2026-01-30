@@ -1,0 +1,16 @@
+---
+title: "In Search of Wildness"
+date: "2007-04-09 04:04:00"
+author: "fred"
+categories:
+  - "Environment"
+  - "Reflections"
+  - "The Writing Life"
+tags:
+status: "publish"
+slug: "in-search-of-wildness"
+post_id: "221"
+guid: "http://www.dougthompson.com/fragments/?p=221"
+---
+
+Emily Dickinson was right to see that a prairie consists of only one flower and a bee. When my world was small, a quarter acre vacant wooded lot was enough to make a wilderness.I grew up in the limits of a sprawling Alabama city, but I was happiest when I imagined I was surrounded by 'wilderness'. In the leafy chaos of empty lots and wooded neighborhood margins I was a pioneer. Playing cowboys and Indians in a tiny fraction of an acre of woods, I could imagine that I was in undisturbed 'native land', and belonged there as a native myself.As I grew older, I needed more of the nutrient of wildness than my little neighborhood woods could give. I went to summer camp and my backyard forest was magnified a thousand fold. Living at camp for a week, smelling of creek water and pine straw with a hundred other free-ranging feral children,I felt more connected to the larger life of the world than I would have after an entire summer of immersion in chlorine-smelling swimming pools or organized, sanitized sports.I fished to find wilderness. Fishing possessed its own sense of isolation and otherness and was its own alien country fit for a young explorer. Mostly I fished alone walking the shoreline; more often than not, I'd find myself distracted by a little side creek or a rock bluff along the lake and I would forget fishing entirely. It was not the fish I was after, after all.Like many of my friends, I followed my father onto the golf courses that spread into the countryside ahead of the expanding city. Our dads went there looking for something--to find tranquility and be near the land perhaps by chasing behind a little white ball. I'd wander off the manicured fairways into the rough turning logs for salamanders. And I decided that for me, just being out there was the point.It is not easy these days for city children to know the joys of secret woods. Most of the tiny wilderness sanctuaries of my childhood are paved over now. Locked behind guardhouses of gated communities, they’ve become uninviting and forbidden domesticated places. Even the margins and edges from youth were not far enough away to provide reliable wildness. Maybe knowing this has made me long for remoter places when looking for our true home, a place for roots in our later years.Now, far beyond the edges of a town so small that there are no spreading suburbs, we have found those roots. A vast forest surrounds me, and creeks flow full of bright fish and sunlight. I have tranquility by the sky-full here, and few neighbors to disturb in my rambling walks.This little valley may be the place I knew I would belong to long ago in that half-acre woods. And I have to wonder if I did not start moving to Floyd County while picking berries with small hands-- beyond my suburban yard in a secret patch of woods where natives lived.This is a repost from Fragments (or elsewhere) from years ago. It just seemed fitting, what with all the reading and thinking lately about childrens' exposure (or lack thereof) to the natural world.
